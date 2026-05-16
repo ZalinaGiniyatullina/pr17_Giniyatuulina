@@ -1,0 +1,16 @@
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\bin\Debug\pr17_Giniyatullina.exe.config
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\bin\Debug\pr17_Giniyatullina.exe
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\bin\Debug\pr17_Giniyatullina.pdb
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina.csproj.AssemblyReference.cache
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\MainWindow.g.cs
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\App.g.cs
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina_MarkupCompile.cache
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina_MarkupCompile.lref
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\MainWindow.baml
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina.g.resources
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina.Properties.Resources.resources
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina.csproj.GenerateResource.cache
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina.csproj.CoreCompileInputs.cache
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina.exe
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina.pdb
+C:\Users\79678\Desktop\дз\Мирош\pr17_Giniyatullina\obj\Debug\pr17_Giniyatullina.exe.config
